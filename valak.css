@@ -91,3 +91,22 @@
     overflow-x: hidden;
     z-index: 1;
 }
+
+.valak-title {
+    width: 100%;
+    height: 100%;
+    margin: 8px auto 0;
+    position: relative;
+    z-index: 10;
+    background: linear-gradient(
+        to right,
+        #6554AF,
+        #9575DE,
+        #FFFFFF
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
