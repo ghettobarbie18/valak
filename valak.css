@@ -69,15 +69,24 @@
 .valak-textbox {
     width: 500px;
     height: 680px;
-    top: 15px;
+    max-width: 100%;
+    position: absolute;
+    top: 165px;
     left: 50%;
-    background-color: #2B2730;
-    filter: opacity(50%);
+    transform: translateX(-50%);
+    box-sizing: border-box;
+
+    background-color: rgba(43, 39, 48, 0.75);
+
     text-align: justify;
     padding: 20px;
     color: white;
+
     font-family: "Fondamento", cursive;
     font-weight: 400;
     font-style: normal;
-    overflow: hidden;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1;
 }
