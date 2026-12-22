@@ -114,3 +114,25 @@
     font-style: normal;
     letter-spacing: 5px;
 }
+
+.valak-textbox::first-letter {
+    font-family: "Lovers Quarrel", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    float: left;
+    line-height: 0.8;
+    padding-right: 8px;
+    padding-top: 5px;
+
+    background: linear-gradient(
+        135deg,
+        #E966A0,
+        #D8B4E2,
+        #FFFFFF
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
