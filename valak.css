@@ -37,21 +37,21 @@
         /* BOTTOM BORDER */
         linear-gradient(
             to right,
-            #6554AF,
-            #6554AF
+            #E966A0,
+            #E966A0
         ) bottom / 100% 2px no-repeat,
 
         /* LEFT BORDER - FADES UPWARD */
         linear-gradient(
             to top,
-            #6554AF,
+            #E966A0,
             transparent
         ) left bottom / 2px 100% no-repeat,
 
         /* RIGHT BORDER - FADES UPWARD */
         linear-gradient(
             to top,
-            #6554AF,
+            #E966A0,
             transparent
         ) right bottom / 2px 100% no-repeat;
 }
