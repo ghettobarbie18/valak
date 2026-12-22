@@ -60,6 +60,7 @@
     width: 550px;
     height: 150px;
     margin: auto;
+    z-index: 10;
     background-image: url("https://i.imgur.com/xNi77Sl.png");
     background-position: center;
     background-size: cover;
