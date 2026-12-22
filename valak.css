@@ -10,6 +10,20 @@
     background-clip: padding-box;
 }
 
+/* SCROLLING BACKGROUND */
+.valak-template::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: url("https://cdna.artstation.com/p/assets/images/images/072/485/792/large/alaskan-fx-fractal-025.jpg?1707461937");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    pointer-events: none;
+}
+
 /* BOTTOM BORDER */
 .valak-template::after {
     content: "";
@@ -36,18 +50,4 @@
         left bottom / 5px 100% no-repeat,
         linear-gradient(to top, #6554AF, transparent)
         right bottom / 5px 100% no-repeat;
-}
-
-/* SCROLLING BACKGROUND */
-.valak-template::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    background-image: url("https://cdna.artstation.com/p/assets/images/images/072/485/792/large/alaskan-fx-fractal-025.jpg?1707461937");
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    pointer-events: none;
 }
