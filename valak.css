@@ -65,3 +65,18 @@
     background-position: center;
     background-size: cover;
 }
+
+.valak-textbox {
+    width: 500px;
+    height: 680px;
+    top: 15px;
+    left: 50%;
+    background-color: #2B2730;
+    filter: opacity(50%);
+    text-align: justify;
+    padding: 20px;
+    color: white;
+    font-family: "Fondamento", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
