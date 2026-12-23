@@ -135,3 +135,10 @@
     font-style: normal;
     letter-spacing: 30px;
 }
+
+.valak-speech {
+    color: #6554AF;
+    font-family: "Srisakdi", system-ui;
+    font-weight: 700;
+    font-style: normal;
+}
